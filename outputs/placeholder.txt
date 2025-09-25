@@ -1,0 +1,6 @@
+This file is a placeholder.
+
+In a real scenario, you would run a command like:
+`python src/analyze_authors.py > outputs/unique_authors.txt`
+
+This file would then contain the list of unique authors, which you could upload to NotebookLM as a source.
